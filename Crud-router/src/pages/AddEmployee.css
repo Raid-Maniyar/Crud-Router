@@ -1,0 +1,98 @@
+
+.add-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #283847, #111827);
+  padding: 40px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+.add-card {
+  width: 100%;
+  max-width: 520px;
+  background: rgba(31, 41, 55, 0.9);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  border-radius: 18px;
+  padding: 28px;
+  backdrop-filter: blur(10px);
+}
+
+.add-card h1 {
+  text-align: center;
+  color: #38bdf8;
+  margin-bottom: 22px;
+  font-size: 24px;
+}
+
+.add-form {
+  display: grid;
+  gap: 14px;
+}
+
+.add-form label {
+  color: #9ca3af;
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.add-form input,
+.add-form select {
+  width: 100%;
+  padding: 11px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  background: rgba(17, 24, 39, 0.8);
+  color: #e5e7eb;
+  outline: none;
+  font-size: 14px;
+}
+
+.add-form input::placeholder {
+  color: #6b7280;
+}
+
+.add-form input:focus,
+.add-form select:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.25);
+}
+
+.add-form input[type="file"] {
+  padding: 8px;
+  background: transparent;
+  border: none;
+  color: #9ca3af;
+}
+
+.add-btn {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: #38bdf8;
+  color: #020617;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.add-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(56, 189, 248, 0.35);
+}
+
+.error {
+  color: #f87171;
+  font-size: 12px;
+  margin-top: 4px;
+  display: block;
+}
+
+@media (max-width: 480px) {
+  .add-card {
+    padding: 22px;
+  }
+}
